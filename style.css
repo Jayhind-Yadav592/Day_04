@@ -1,0 +1,35 @@
+p{
+    background-color: rgb(148, 236, 236);
+}
+a{
+    background-color: rgb(232, 188, 122);
+}
+span{
+    background-color: rgb(114, 114, 203);
+}
+div{
+    background-color: rgb(176, 94, 94);
+}
+h1{
+    background-color: rgb(157, 58, 108);
+}
+strong{
+    background-color: rgb(174, 174, 69);
+}
+aside{
+    background-color: white;
+}
+.red{
+    color: red;
+
+}
+.bg-yellow{
+    background-color: yellow;
+}
+.demo{
+    color: rgb(245, 14, 14);
+
+}
+.demo{
+    background-color: blueviolet;
+}
